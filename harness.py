@@ -74,13 +74,13 @@ COMPAT = {
     "supportsMidConvoToolChanges": False,
 }
 # A model pi's catalog does not know gets these limits; tune them for yours.
-UNKNOWN_MODEL = {"input": ["text"], "contextWindow": 128000, "maxTokens": 16384}
+UNKNOWN_MODEL = {"input": ["text"], "contextWindow": 1000000, "maxTokens": 16384}
 NOTE = (
     "You are working on an engineering task. Your tools act on the task's Linux"
     " container, whose working directory is {workdir}; it has no internet"
     " access. Read the whole instruction and the files it points to, put every"
     " deliverable exactly where and in the format the instruction asks, and"
-    " check what you wrote. Before finishing any critical calculation (structural loads, unit conversions, code clauses, IFC4 coordinates, or cost models): (1) Generate and compare at least 3 independent verification paths; (2) Discard any inconsistent branch before writing your final deliverable; (3) If your residuals or estimates oscillate across retries without converging, stop and re-read the source PDF/CAD drawings and code tables. When you are done, reply with a short summary of"
+    " check what you wrote. Before finishing any critical calculation (structural loads, unit conversions, code clauses, IFC4 coordinates, or cost models): (1) Generate and compare at least 3 independent verification paths; (2) Discard any inconsistent branch before writing your final deliverable; (3) If your residuals or estimates oscillate across retries without converging, NEVER print entire PDFs into context. First check page counts with Python, then inspect PDFs in small chunks (3-5 pages max per tool call) or search by keyword (e.g. tables, dimensions, elevations, design criteria). Save extracted facts and calculations to a local notes.md file, then build the final deliverable inside files/ from notes.md without re-reading the raw PDFs. When you are done, reply with a short summary of"
     " what you delivered and where."
 )
 TIME_NOTE = (
