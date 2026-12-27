@@ -18,7 +18,7 @@ def header(d, w, title, subtitle):
 
 def footer(d, w, h):
     d.line([(30, h - 42), (w - 30, h - 42)], fill=BORDER, width=1)
-    d.text((30, h - 30), "Repo: github.com/Hectorreynosoart/ple-my-harness  |  Commit: 438e746f750b372eabcfd0f03c22d99ca6acc4c6  |  MIT License", fill="#6e7681")
+    d.text((30, h - 30), "Repo: github.com/Hectorreynosoart/ple-my-harness  |  Commit: cfc209e  |  MIT License", fill="#6e7681")
 
 # ----------------------------------------------------------------------
 # IMAGEN 1: Arquitectura y Flujo de Ejecución
@@ -26,7 +26,7 @@ def footer(d, w, h):
 W, H = 980, 480
 img = Image.new("RGB", (W, H), BG)
 d = ImageDraw.Draw(img)
-header(d, W, "1. Architecture & Execution Flow — ple-my-harness", "Wraps Pi (@earendil-works/pi-coding-agent v1.1.0) on google-cloud/claude-opus-5-5")
+header(d, W, "1. Architecture & Execution Flow — ple-my-harness", "Wraps Pi (@earendil-works/pi-coding-agent v1.1.0) on google-cloud/claude-opus-5-5 & gemini-helium")
 
 nodes = [
     (40,  105, 225, 215, "serve.py", "WebSocket Entrypoint\ntaskbridge.run(\n  harness.solve\n)", BLUE),
