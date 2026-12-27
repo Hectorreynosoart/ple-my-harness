@@ -26,7 +26,7 @@ def footer(d, w, h):
 W, H = 980, 480
 img = Image.new("RGB", (W, H), BG)
 d = ImageDraw.Draw(img)
-header(d, W, "1. Architecture & Execution Flow — ple-my-harness", "Wraps Pi (@earendil-works/pi-coding-agent v1.1.0) on google-cloud/claude-opus-5-5 & gemini-helium")
+header(d, W, "1. Architecture & Execution Flow — ple-my-harness", "Wraps Pi (@earendil-works/pi-coding-agent v1.1.0) on google-cloud/gemini-helium & gemini-helium")
 
 nodes = [
     (40,  105, 225, 215, "serve.py", "WebSocket Entrypoint\ntaskbridge.run(\n  harness.solve\n)", BLUE),
@@ -157,7 +157,7 @@ for idx, (c1, c2, c3, col) in enumerate(rows):
     y += h_box + 10
 
 d.rounded_rectangle([35, 390, W - 35, 425], radius=6, fill=CARD, outline=BLUE, width=1)
-d.text((52, 401), "Primary configured model_api in repo README: google-cloud/claude-opus-5-5", fill=TEXT)
+d.text((52, 401), "Primary configured model_api in repo README: google-cloud/gemini-helium", fill=TEXT)
 
 footer(d, W, H)
 img.save("evidence_4_models.png")

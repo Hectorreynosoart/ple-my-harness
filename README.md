@@ -2,7 +2,7 @@
 
 Wraps the open-source [Pi](https://github.com/badlogic/pi-mono) coding agent
 (`@earendil-works/pi-coding-agent`, pinned to `1.1.0`) on the Google-sponsored
-`google-cloud/claude-opus-5-5` model. `harness.py` and the TypeScript extension
+`google-cloud/gemini-helium` model. `harness.py` and the TypeScript extension
 `task-tools.ts` bridge Pi to the serve protocol.
 
 ## How it works
