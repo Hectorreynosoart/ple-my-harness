@@ -39,9 +39,7 @@ the version in `package.json`, run `npm install --package-lock-only` to refresh
 `package-lock.json`, and commit both files.
 
 To change the model, set `model_api` in `submission.yaml` to any model in
-[`docs/models.md`](../../docs/models.md). Claude models
-(`google-cloud/claude-*`, or `anthropic/*` in a local run on your own key) use
-Pi's native `anthropic` provider, and Gemini models (`google-cloud/gemini-*`, or
+[`docs/models.md`](../../docs/models.md). Gemini models (`google-cloud/gemini-*`, or
 `gemini/*` in a local run) use Pi's native `google` provider, inheriting context
 limits, thinking support, and vision support from Pi's built-in catalog. Any
 model not in Pi 1.1.0's catalog, including OpenAI-compatible models and
@@ -58,6 +56,6 @@ token budget that Argon rejects with `400`.
   those inside the task container).
 - Individual `bash` calls can run for up to 600 seconds (the protocol maximum).
 - `harness.py` appends the task's remaining minutes to Pi's system prompt, stops Pi 90 seconds before the task deadline, and sends Pi's latest response as `final_message`.
-- Pi is configured (`SETTINGS` in `harness.py`) to retry failed model requests up to 8 times over ~4 minutes, allow up to an hour for silent reasoning streams, and keep Claude's prompt cache warm during long commands.
+- Pi is configured (`SETTINGS` in `harness.py`) to retry failed model requests up to 8 times over ~4 minutes, allow up to an hour for silent reasoning streams, and keep the prompt cache warm during long commands.
 - Task MCP servers are passed to Pi via `mcp.json`.
 - `npm ci` installs exact versions from `package-lock.json`, so every build gets the same packages.
