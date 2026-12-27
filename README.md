@@ -1,4 +1,4 @@
-# pi-opus: Pi Coding Agent on Claude Opus 5.5
+# pi-opus: Pi Coding Agent on Gemini Helium
 
 Wraps the open-source [Pi](https://github.com/badlogic/pi-mono) coding agent
 (`@earendil-works/pi-coding-agent`, pinned to `1.1.0`) on the Google-sponsored
